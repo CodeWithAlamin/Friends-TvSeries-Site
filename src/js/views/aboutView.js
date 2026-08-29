@@ -33,7 +33,7 @@ export default function () {
           <h2 class="secondary-heading">Content Sources</h2>
           <p class="explanation">
             Video links are sourced from publicly available third-party APIs (specifically crowcast.x10.mx 
-            and vidsrc.cc). This project serves as an interface to access this content and does not host, 
+            and player.vidlove.cc). This project serves as an interface to access this content and does not host, 
             store, or distribute any copyrighted material.
           </p>
           

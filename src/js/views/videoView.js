@@ -1,12 +1,79 @@
 export default function (data) {
   const epNum = data.episode.episode;
   const seasonNum = data.season.season;
+  const sourceStorageKey = "friends-tv-selected-source";
 
-  // crowcast.x10.mx
-  const source1 = `<iframe id="my-player" class="responsive-embed-item" src="https://vidsrc.cc/v2/embed/tv/tt0108778/${seasonNum}/${epNum}" frameborder="0" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>`;
+  const sources = [
+    {
+      name: "VidLove",
+      url: `https://player.vidlove.cc/embed/tv/1668/${seasonNum}/${epNum}`,
+    },
+    {
+      name: "Cinezo",
+      url: `https://player.cinezo.live/embed/tv/1668/${seasonNum}/${epNum}`,
+    },
+    {
+      name: "Vidup",
+      url: `https://vidup.to/tv/1668/${seasonNum}/${epNum}`,
+    },
+    {
+      name: "111Movies",
+      url: `https://111movies.net/tv/1668/${seasonNum}/${epNum}?autoplay=1&theme=23ddc36c`,
+    },
+  ];
 
-  // moviepire.net (backup source)
-  // const source2 = `<iframe id="my-player" allowfullscreen="" referrerpolicy="origin" src="https://vidsrc.xyz/embed/tv/1668/${seasonNum}-${epNum}"></iframe>`;
+  const getActiveSource = () => {
+    const defaultSource = sources[0];
+
+    try {
+      const savedSourceName = localStorage.getItem(sourceStorageKey);
+
+      if (!savedSourceName) {
+        return defaultSource;
+      }
+
+      return (
+        sources.find((source) => source.name === savedSourceName) ?? defaultSource
+      );
+    } catch (error) {
+      return defaultSource;
+    }
+  };
+
+  const activeSource = getActiveSource();
+
+  const sourceButtons = sources
+    .map(
+      (source) => `
+        <button
+          type="button"
+          class="video-source-switcher__button ${
+            source.name === activeSource.name ? "is-active" : ""
+          }"
+          data-video-source
+          data-video-source-name="${source.name}"
+          data-video-source-url="${source.url}"
+        >
+          ${source.name}
+        </button>
+      `,
+    )
+    .join("");
+
+  const iframeMarkup = `
+    <iframe
+      id="my-player"
+      class="responsive-embed-item"
+      data-video-frame
+      src="${activeSource.url}"
+      frameborder="0"
+      allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+      allowfullscreen="true"
+      webkitallowfullscreen="true"
+      mozallowfullscreen="true"
+    ></iframe>
+  `;
+
 
   const innerMarkup = data.season.episodes
     .map(
@@ -37,7 +104,11 @@ export default function (data) {
 <section class="video-section">
 
   <div class="video-container">
-  ${source1}
+    <div class="video-source-switcher" aria-label="Video sources">
+      ${sourceButtons}
+    </div>
+
+    ${iframeMarkup}
   </div>
 
   <div class="video-info">
