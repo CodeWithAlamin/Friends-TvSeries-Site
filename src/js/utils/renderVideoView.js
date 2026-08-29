@@ -9,6 +9,10 @@ export default function (data) {
   const layoutdata = videoView(data);
   const container = document.getElementById("App");
 
+  if (!container) {
+    return;
+  }
+
   container.style.transform = "translateX(1rem)";
   container.style.opacity = "0";
   window.scrollTo(0, 0);

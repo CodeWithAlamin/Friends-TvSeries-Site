@@ -1,6 +1,11 @@
 export default function () {
   const darkModeToggle = document.getElementById("dark-mode-toggle");
   const root = document.documentElement;
+
+  if (!darkModeToggle) {
+    return;
+  }
+
   const darkMode = function () {
     root.classList.toggle("dark-mode", darkModeToggle.checked);
     localStorage.setItem("darkMode", darkModeToggle.checked ? "on" : "off");

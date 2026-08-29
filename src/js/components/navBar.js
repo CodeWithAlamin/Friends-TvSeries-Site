@@ -13,18 +13,21 @@ export default class {
     this.navLinkClick = this.navLinkClick.bind(this);
     this.navSeasonSelection = this.navSeasonSelection.bind(this);
 
-    [this.btnMenu, this.overlay].forEach((el) =>
-      el.addEventListener("click", this.toggleNav.bind(this)),
-    );
+    if (this.btnMenu && this.overlay) {
+      [this.btnMenu, this.overlay].forEach((el) =>
+        el.addEventListener("click", this.toggleNav.bind(this)),
+      );
+    }
 
     this.navLink.forEach((link) =>
       link.addEventListener("click", this.navLinkClick.bind(this)),
     );
 
-    // Use an arrow function to capture the correct `this` context
-    this.seasonNav.addEventListener("change", (event) =>
-      this.navSeasonSelection(event),
-    );
+    if (this.seasonNav) {
+      this.seasonNav.addEventListener("change", (event) =>
+        this.navSeasonSelection(event),
+      );
+    }
   }
 
   toggleNav() {
@@ -52,7 +55,10 @@ export default class {
   navLinkClick(e) {
     e.preventDefault();
 
-    const { hash } = e.target;
+    const link = e.target.closest("a");
+    if (!link) return;
+
+    const { hash } = link;
     const dest = hash.replace("#", "");
     const name = dest[0].toUpperCase() + dest.slice(1);
     const state = { dest, name };

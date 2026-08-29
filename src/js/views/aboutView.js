@@ -32,21 +32,23 @@ export default function () {
 
           <h2 class="secondary-heading">Content Sources</h2>
           <p class="explanation">
-            Video links are sourced from publicly available third-party APIs (specifically crowcast.x10.mx 
-            and player.vidlove.cc). This project serves as an interface to access this content and does not host, 
-            store, or distribute any copyrighted material.
+            This project may include links or embedded players to third-party video services. Those services
+            are operated by other parties. We do not host the media files in this repository, and we do not
+            independently verify the licensing status of every external source.
           </p>
-          
-          <h2 class="secondary-heading">Legal Disclaimer</h2>
+
+          <h2 class="secondary-heading">Legal Notice</h2>
           <p class="explanation">
-            This is a non-commercial, educational project created for personal use and learning purposes only. 
-            All "Friends" content, characters, and related intellectual property belong to Warner Bros. 
-            Entertainment Inc. This site is not affiliated with, endorsed by, or sponsored by Warner Bros., 
-            NBC, or any entities associated with the "Friends" TV series.
+            This is a personal, non-commercial learning project. The "Friends" series and related intellectual
+            property belong to their respective owners. This site is not affiliated with, endorsed by, or
+            sponsored by Warner Bros., NBC, or any entity associated with the show.
           </p>
           <p class="explanation">
-            If you are a copyright owner and believe content accessible through this interface infringes on 
-            your rights, please contact me immediately so I can address your concerns.
+            If you are a rights holder and believe that a link or embed in this project infringes your rights,
+            please contact the maintainers with the relevant details so the issue can be reviewed.
+          </p>
+          <p class="explanation">
+            This notice is for informational purposes only and is not legal advice.
           </p>
         </section>
 

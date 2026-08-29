@@ -45,17 +45,17 @@ The application uses:
 - Dynamic content rendering
 - Custom event handling
 
-## Legal Disclaimer
+## Legal / Copyright Notice
 
-This project is a personal, non-commercial application created for educational purposes and personal use only. The website doesn't host, store, or distribute any copyrighted media content.
+This project is a personal, non-commercial learning project. It does not host media files in this repository and does not claim ownership of the content it may link to or embed.
 
-All video content is streamed from third-party sources (specifically "vidsrc.cc" and "crowcast.x10.mx") through their public APIs. This project simply organizes and provides an interface to access content that is already publicly available elsewhere on the internet.
+The site may include links or embedded players to third-party services. Those services are operated by other parties, and whether a particular stream or link is authorized depends on the rights holder, the service provider, and applicable local law. This project does not independently verify the licensing or legality of every external source.
 
-I do not claim ownership of any media content accessible through this website, and all copyrighted content belongs to their respective owners. The "Friends" TV series and all related characters, storylines, and content are the property of Warner Bros. Entertainment Inc.
+The "Friends" TV series and related intellectual property remain the property of their respective owners. This project is not affiliated with, sponsored by, or endorsed by Warner Bros. Entertainment Inc., NBC, or any associated entity.
 
-If you are a copyright owner and believe that content accessible through this site infringes on your rights, please contact me immediately, and I will promptly address your concerns.
+If you are a rights holder and believe a link or embed in this project infringes your rights, please contact the maintainers and provide the relevant details so the issue can be reviewed promptly.
 
-This project is not affiliated with, sponsored by, or endorsed by Warner Bros. Entertainment Inc., NBC, or any entities associated with the "Friends" TV series.
+This notice is for informational purposes only and is not legal advice.
 
 ## Project Background
 

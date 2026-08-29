@@ -42,7 +42,11 @@ function appClick(ev) {
 }
 
 function addListeners() {
-  document.getElementById("App").addEventListener("click", appClick);
+  const appRoot = document.getElementById("App");
+
+  if (appRoot) {
+    appRoot.addEventListener("click", appClick);
+  }
 
   // when the user clicks back or forward
   window.addEventListener("popstate", checkState);
