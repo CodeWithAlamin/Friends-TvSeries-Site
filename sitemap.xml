@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Season pages -->
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season1</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season2</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season3</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season4</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season5</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season6</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season7</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season8</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season9</loc>
+  </url>
+  <url>
+    <loc>https://friends-tv-series-alamin.netlify.app/#season10</loc>
+  </url>
+</urlset>
